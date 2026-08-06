@@ -1,0 +1,90 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #ffffff;
+  border-bottom: 1px solid var(--border);
+}
+
+.bar {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-height: 76px;
+}
+
+.desktopNav {
+  display: flex;
+  align-items: stretch;
+  align-self: stretch;
+  gap: 2px;
+}
+
+.right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: none;
+}
+
+.burger {
+  display: none;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border: 1px solid var(--border-cta);
+  border-radius: 4px;
+  background: #ffffff;
+  color: var(--navy);
+  font-size: 18px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.drawer {
+  border-top: 1px solid var(--border);
+  background: #ffffff;
+  max-height: 70vh;
+  overflow: auto;
+}
+
+.drawerGrid {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 8px 16px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 4px 20px;
+}
+
+/* Below 1120px: collapse the inline nav into a hamburger drawer. */
+@media (max-width: 1119px) {
+  .desktopNav {
+    display: none;
+  }
+  .burger {
+    display: grid;
+  }
+}
+
+@media (min-width: 1120px) {
+  /* The drawer is a mobile-only affordance. */
+  .drawer {
+    display: none;
+  }
+}
+
+.mailerBtn {
+  display: inline-block;
+}
+
+/* Below 620px: hide the secondary "Received a mailer?" button. */
+@media (max-width: 619px) {
+  .mailerBtn {
+    display: none;
+  }
+}

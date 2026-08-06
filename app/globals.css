@@ -1,0 +1,252 @@
+/* ==========================================================================
+   iLending redesign — global styles & design tokens
+   Fonts: Public Sans (UI/copy), IBM Plex Mono (eyebrows/numerics) via next/font
+   ========================================================================== */
+
+:root {
+  /* Ink / navy */
+  --navy: #0A1F33;
+  --navy-deep: #06182A;
+  --navy-tint: #123047;
+  --ink-nav: #23384B;
+
+  /* Teal / brand */
+  --teal: #0F9E93;
+  --teal-dark: #0B7F76;
+  --teal-darker: #0A6A63;
+  --teal-light: #4ED8C9;
+  --teal-pale: #E3F4F2;
+  --teal-on-navy: #7FE0D6;
+
+  /* Text */
+  --body: #4C5A66;
+  --body-strong: #3B4A57;
+  --secondary: #6B7C89;
+  --muted: #7C8B97;
+  --muted-2: #9AA8B3;
+
+  /* On navy */
+  --on-navy-body: #C3D3DF;
+  --on-navy-muted: #9FB3C4;
+  --on-navy-legal: #6E8598;
+
+  /* Lines / surfaces */
+  --border: #DDE3E8;
+  --border-light: #EDF1F4;
+  --border-cta: #C9D3DB;
+  --surface: #FFFFFF;
+  --surface-alt: #F4F7F9;
+  --surface-alt-2: #F8FAFB;
+  --ph-fill: #E8EEF2;
+  --ph-stripe: #DFE7EC;
+
+  --maxw: 1280px;
+  --gutter: 24px;
+
+  --font-sans: var(--font-public-sans), Helvetica, Arial, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--surface);
+  color: var(--navy);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition-duration: 0.001ms !important;
+  }
+}
+
+a {
+  color: var(--teal-dark);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--teal-darker);
+}
+
+p {
+  text-wrap: pretty;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* Anchor offset for the sticky header (e.g. #apr on the home page) */
+[id] {
+  scroll-margin-top: 96px;
+}
+
+/* --------------------------------------------------------------------------
+   Focus visibility (design defines none — we add accessible teal rings)
+   -------------------------------------------------------------------------- */
+:where(a, button, input, [tabindex]):focus-visible {
+  outline: 3px solid var(--teal);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+/* --------------------------------------------------------------------------
+   Range sliders (webkit + moz)
+   -------------------------------------------------------------------------- */
+input[type='range'] {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  width: 100%;
+  cursor: pointer;
+}
+input[type='range']::-webkit-slider-runnable-track {
+  height: 4px;
+  background: var(--border);
+  border-radius: 999px;
+}
+input[type='range']::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 22px;
+  width: 22px;
+  margin-top: -9px;
+  border-radius: 50%;
+  background: var(--navy);
+  border: 4px solid #ffffff;
+  box-shadow: 0 1px 6px rgba(10, 31, 51, 0.35);
+  cursor: grab;
+}
+input[type='range']::-webkit-slider-thumb:active {
+  cursor: grabbing;
+}
+input[type='range']::-moz-range-track {
+  height: 4px;
+  background: var(--border);
+  border-radius: 999px;
+}
+input[type='range']::-moz-range-thumb {
+  height: 22px;
+  width: 22px;
+  border-radius: 50%;
+  background: var(--navy);
+  border: 4px solid #ffffff;
+  box-shadow: 0 1px 6px rgba(10, 31, 51, 0.35);
+  cursor: grab;
+}
+input[type='range']:focus-visible::-webkit-slider-thumb {
+  outline: 3px solid var(--teal);
+  outline-offset: 2px;
+}
+
+/* Text inputs */
+.field {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 15px;
+  color: var(--navy);
+  background: #ffffff;
+  transition: border-color 0.15s;
+}
+.field:focus {
+  border-color: var(--teal);
+  outline: none;
+}
+.field:focus-visible {
+  outline: 3px solid var(--teal);
+  outline-offset: 1px;
+}
+
+/* --------------------------------------------------------------------------
+   Hover interaction classes (color / border / transform only, .15s–.2s)
+   -------------------------------------------------------------------------- */
+.lnk {
+  transition: color 0.15s;
+}
+.nav-item {
+  color: var(--ink-nav);
+  transition: color 0.15s;
+}
+.nav-item:hover {
+  color: var(--teal);
+}
+.card-hover {
+  transition: border-color 0.15s;
+}
+.card-hover:hover {
+  border-color: var(--teal);
+}
+.btn-primary {
+  background: var(--teal);
+  color: #ffffff;
+  transition: background-color 0.15s;
+}
+.btn-primary:hover {
+  background: var(--teal-dark);
+  color: #ffffff;
+}
+.btn-secondary {
+  border: 1px solid var(--border-cta);
+  color: var(--navy);
+  transition: border-color 0.15s;
+}
+.btn-secondary:hover {
+  border-color: var(--navy);
+  color: var(--navy);
+}
+.btn-ghost-navy {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+  transition: border-color 0.15s;
+}
+.btn-ghost-navy:hover {
+  border-color: #ffffff;
+  color: #ffffff;
+}
+.footer-lnk {
+  color: var(--on-navy-muted);
+  transition: color 0.15s;
+}
+.footer-lnk:hover {
+  color: #ffffff;
+}
+.util-lnk {
+  color: var(--on-navy-muted);
+  transition: color 0.15s;
+}
+.util-lnk:hover {
+  color: #ffffff;
+}
+.drawer-lnk {
+  transition: color 0.15s;
+}
+.drawer-lnk:hover {
+  color: var(--teal);
+}
+.menu-item {
+  transition: background-color 0.15s;
+}
+.menu-item:hover {
+  background: var(--surface-alt);
+}
+.hero-lnk {
+  transition: color 0.15s;
+}
+.hero-lnk:hover {
+  color: #ffffff;
+}

@@ -1,0 +1,241 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://ilendingcarloanrefinancing.com/#website",
+      "url": "https://ilendingcarloanrefinancing.com",
+      "name": "iLending",
+      "publisher": {
+        "@id": "https://ilendingcarloanrefinancing.com/#organization"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://ilendingcarloanrefinancing.com/auto-loan-refinancing#webpage",
+      "url": "https://ilendingcarloanrefinancing.com/auto-loan-refinancing",
+      "name": "Auto loan refinancing",
+      "description": "Replace the loan you were handed at the dealership with one shopped across more than fifty lenders. Average client saving: $148 a month.",
+      "isPartOf": {
+        "@id": "https://ilendingcarloanrefinancing.com/#website"
+      },
+      "about": {
+        "@id": "https://ilendingcarloanrefinancing.com/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://ilendingcarloanrefinancing.com/auto-loan-refinancing#breadcrumb"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://ilendingcarloanrefinancing.com/auto-loan-refinancing#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://ilendingcarloanrefinancing.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Refinance",
+          "item": "https://ilendingcarloanrefinancing.com/other-refinancing-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Auto loan refinancing",
+          "item": "https://ilendingcarloanrefinancing.com/auto-loan-refinancing"
+        }
+      ]
+    },
+    {
+      "@type": "LoanOrCredit",
+      "@id": "https://ilendingcarloanrefinancing.com/auto-loan-refinancing#product",
+      "name": "Auto loan refinancing",
+      "description": "Refinancing pays off an existing auto loan with a new one on better terms. The vehicle does not change; the rate, the term, or both do.",
+      "provider": {
+        "@id": "https://ilendingcarloanrefinancing.com/#organization"
+      },
+      "loanType": "Auto loan refinancing",
+      "currency": "USD",
+      "areaServed": {
+        "@type": "Country",
+        "name": "US"
+      },
+      "amount": {
+        "@type": "MonetaryAmount",
+        "currency": "USD",
+        "minValue": 5000,
+        "maxValue": 150000
+      },
+      "loanTerm": {
+        "@type": "QuantitativeValue",
+        "minValue": 12,
+        "maxValue": 96,
+        "unitCode": "MON"
+      },
+      "annualPercentageRate": {
+        "@type": "QuantitativeValue",
+        "minValue": 5.49,
+        "maxValue": 15.49,
+        "unitText": "PERCENT"
+      },
+      "requiredCollateral": "The financed vehicle secures the new loan."
+    },
+    {
+      "@type": "Service",
+      "@id": "https://ilendingcarloanrefinancing.com/auto-loan-refinancing#service",
+      "name": "Auto loan refinancing brokerage",
+      "serviceType": "Auto loan refinancing",
+      "provider": {
+        "@id": "https://ilendingcarloanrefinancing.com/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "US"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Existing auto loan borrowers in the United States"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Indicative rates by credit tier",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "name": "Excellent 720+",
+            "priceCurrency": "USD",
+            "itemOffered": {
+              "@type": "LoanOrCredit",
+              "name": "Auto refinance — Excellent 720+",
+              "loanType": "Auto loan refinancing",
+              "currency": "USD",
+              "annualPercentageRate": {
+                "@type": "QuantitativeValue",
+                "value": 5.49,
+                "unitText": "PERCENT"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Good 660–719",
+            "priceCurrency": "USD",
+            "itemOffered": {
+              "@type": "LoanOrCredit",
+              "name": "Auto refinance — Good 660–719",
+              "loanType": "Auto loan refinancing",
+              "currency": "USD",
+              "annualPercentageRate": {
+                "@type": "QuantitativeValue",
+                "value": 7.49,
+                "unitText": "PERCENT"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Fair 600–659",
+            "priceCurrency": "USD",
+            "itemOffered": {
+              "@type": "LoanOrCredit",
+              "name": "Auto refinance — Fair 600–659",
+              "loanType": "Auto loan refinancing",
+              "currency": "USD",
+              "annualPercentageRate": {
+                "@type": "QuantitativeValue",
+                "value": 10.99,
+                "unitText": "PERCENT"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Building < 600",
+            "priceCurrency": "USD",
+            "itemOffered": {
+              "@type": "LoanOrCredit",
+              "name": "Auto refinance — Building < 600",
+              "loanType": "Auto loan refinancing",
+              "currency": "USD",
+              "annualPercentageRate": {
+                "@type": "QuantitativeValue",
+                "value": 15.49,
+                "unitText": "PERCENT"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "https://ilendingcarloanrefinancing.com/auto-loan-refinancing#reviewed-product",
+      "name": "iLending auto loan refinancing",
+      "description": "Auto loan refinancing placed across a network of more than fifty lenders.",
+      "brand": {
+        "@id": "https://ilendingcarloanrefinancing.com/#organization"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": 4.8,
+        "bestRating": 5,
+        "worstRating": 1,
+        "ratingCount": 2417,
+        "reviewCount": 1893
+      },
+      "review": [
+        {
+          "@type": "Review",
+          "name": "Rate nine points below my credit union",
+          "reviewBody": "I expected a call center. I got one person who answered the phone every time and explained the two offers in plain English.",
+          "author": {
+            "@type": "Person",
+            "name": "Renee W."
+          },
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": 5,
+            "bestRating": 5,
+            "worstRating": 1
+          }
+        },
+        {
+          "@type": "Review",
+          "name": "One person, every time",
+          "reviewBody": "They came back with a rate nine points below what my own credit union quoted me the week before.",
+          "author": {
+            "@type": "Person",
+            "name": "Alan P."
+          },
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": 5,
+            "bestRating": 5,
+            "worstRating": 1
+          }
+        },
+        {
+          "@type": "Review",
+          "name": "Four days, start to finish",
+          "reviewBody": "The whole thing took four days and I never left the house. The payoff on the old loan happened without me chasing anyone.",
+          "author": {
+            "@type": "Person",
+            "name": "Marisol G."
+          },
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": 4,
+            "bestRating": 5,
+            "worstRating": 1
+          }
+        }
+      ]
+    }
+  ]
+}

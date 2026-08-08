@@ -130,8 +130,8 @@ const DEMO_REVIEWS = true;
 
 /** Fabricated scores paired with real quotes from content/testimonials.ts. */
 const DEMO_RATINGS = [
-  { rating: 5, title: "Rate nine points below my credit union" },
   { rating: 5, title: "One person, every time" },
+  { rating: 5, title: "Rate nine points below my credit union" },
   { rating: 4, title: "Four days, start to finish" },
 ];
 
